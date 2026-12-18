@@ -8,7 +8,7 @@ Designed for FIRST Australia & FIRST UNSW scoring tablets.
 
 Soon™: Supporting all devices, with different UI layouts, scoring systems, and more event management features.
 
-Made for Hack Club's YSWS Terra. Hello reviewers!!
+Originally a project made for Hack Club's YSWS, [Terra](https://terra.hackclub.com/). Hello reviewers!!
 
 > [!NOTE]
 > Mission Control is still an MVP under active development. Please report bugs and feature requests through [GitHub Issues](https://github.com/chrxmium/mission-control/issues).
